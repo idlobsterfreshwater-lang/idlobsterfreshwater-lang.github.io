@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="description" content="Panduan Indukan & Jenis Kelamin Lobster — ID LOBSTER Farm — dokumentasi, edukasi, dan informasi budidaya Red Claw dari ID LOBSTER Farm.">
+  <meta name="theme-color" content="#07110f">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan Indukan &amp; Jenis Kelamin Lobster — ID LOBSTER Farm</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0c0d10;
+      --elevated: #1c1e24;
+      --border: #262626;
+      --text: #f5f5f5;
+      --muted: #a8a8a8;
+      --accent: #0095f6;
+      --male: #ff4d5a;
+      --female: #58a6ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .back {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .back:hover { background: var(--elevated); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; }
+    h2 { margin: 0 0 10px; font-size: 18px; }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+
+    .photo-compare {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .photo-slot {
+      margin: 0;
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .photo-slot img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      background: #111318;
+    }
+
+    .photo-meta { padding: 12px; }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .badge.male { background: rgba(255, 77, 90, 0.18); color: #ff8e96; }
+    .badge.female { background: rgba(88, 166, 255, 0.18); color: #9ecbff; }
+    .photo-title { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+    .photo-note { font-size: 12px; color: var(--muted); }
+
+    .table-wrap { overflow-x: auto; margin-top: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: var(--elevated); color: var(--text); font-weight: 700; }
+    td { color: var(--muted); }
+
+    .info-grid, .calc-grid, .calc-results {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .info-box, .calc-stat {
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .info-box strong { display: block; font-size: 14px; margin-bottom: 4px; color: var(--text); }
+    .calc-field label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+    .calc-field input, .calc-field select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--elevated);
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .calc-stat span { display: block; font-size: 12px; color: var(--muted); }
+    .calc-stat strong { font-size: 20px; color: var(--text); }
+    .calc-note { margin-top: 10px; font-size: 12px; color: var(--muted); }
+
+    ul, ol { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+    li { margin-bottom: 6px; }
+
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--elevated);
+      color: var(--text);
+    }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    @media (max-width: 640px) {
+      .photo-compare, .info-grid, .calc-grid, .calc-results { grid-template-columns: 1fr; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back" href="../index.html">← Kembali ke Beranda</a>
+      <a class="back" href="album-redclaw-01.html">Album Angkatan 01</a>
+    </div>
+
+    <section class="card">
+      <h1>Panduan Membedakan Jantan &amp; Betina Lobster Capit Merah</h1>
+      <p>
+        Pada lobster air tawar capit merah, tanda merah di pinggir luar capit adalah ciri cepat jantan dewasa.
+        Untuk pemilihan indukan, tetap pastikan letak lubang kelaminnya.
+      </p>
+
+      <div class="photo-compare">
+        <figure class="photo-slot">
+          <img
+            src="../Assets/redclaw-jantan.jpg"
+            alt="Capit lobster capit merah jantan dengan tanda merah di pinggir luar"
+          />
+          <figcaption class="photo-meta">
+            <span class="badge male">JANTAN</span>
+            <div class="photo-title">Capit Bertanda Merah / Oranye</div>
+            <div class="photo-note">Lubang kelamin di pangkal kaki jalan ke-5.</div>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-slot">
+          <img
+            src="../Assets/redclaw-betina.jpg"
+            alt="Capit lobster capit merah betina polos tanpa tanda merah"
+          />
+          <figcaption class="photo-meta">
+            <span class="badge female">BETINA</span>
+            <div class="photo-title">Capit Polos Tanpa Tanda Merah</div>
+            <div class="photo-note">Lubang kelamin di pangkal kaki jalan ke-3.</div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Ringkasan Ciri Utama</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Bagian</th>
+              <th>Jantan</th>
+              <th>Betina</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Capit</strong></td>
+              <td>Ada tanda merah/oranye di pinggir luar capit dewasa</td>
+              <td>Polos tanpa tanda merah di bagian capit</td>
+            </tr>
+            <tr>
+              <td><strong>Letak Lubang Kelamin</strong></td>
+              <td>Pangkal kaki jalan ke-5 (paling belakang)</td>
+              <td>Pangkal kaki jalan ke-3</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Perbandingan Tebar Indukan</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <strong>Perbandingan Umum: 1 Jantan : 2–3 Betina</strong>
+          <p style="margin:0;">Cocok untuk bak atau kolam pemijahan standar dengan rumah-rumahan minimal sejumlah total ekor.</p>
+        </div>
+        <div class="info-box">
+          <strong>Perawatan Indukan Gendong Telur</strong>
+          <p style="margin:0;">Pisahkan betina yang mulai menggendong telur ke wadah khusus bila jumlahnya padat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Cara Penyesuaian Air Singkat (Saat Tebar)</h2>
+      <ol>
+        <li><strong>Samakan suhu (15–30 menit):</strong> Apungkan plastik atau wadah lobster di kolam tujuan sebelum dibuka.</li>
+        <li><strong>Campur air pelan-pelan:</strong> Masukkan air kolam sedikit demi sedikit selama 15–20 menit.</li>
+        <li><strong>Jaga gelembung udara &amp; sarang:</strong> Pastikan oksigen cukup dan tempat berlindung tersedia.</li>
+        <li><strong>Puasakan sementara:</strong> Beri pakan tipis setelah tenang, jangan langsung banyak di jam pertama.</li>
+      </ol>
+    </section>
+
+    <section class="card" id="calcIndukan">
+      <h2>Penghitung Tebar &amp; Pakan Indukan</h2>
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="poolLength">Panjang Kolam (m)</label>
+          <input type="number" id="poolLength" min="0.5" step="0.5" value="3">
+        </div>
+        <div class="calc-field">
+          <label for="poolWidth">Lebar Kolam (m)</label>
+          <input type="number" id="poolWidth" min="0.5" step="0.5" value="2">
+        </div>
+        <div class="calc-field">
+          <label for="poolDensity">Kepadatan Tebar (ekor/m²)</label>
+          <input type="number" id="poolDensity" min="1" max="10" step="1" value="4">
+        </div>
+        <div class="calc-field">
+          <label for="femaleRatio">Perbandingan (1 Jantan : N Betina)</label>
+          <select id="femaleRatio">
+            <option value="2">1 : 2</option>
+            <option value="3" selected>1 : 3</option>
+            <option value="4">1 : 4</option>
+          </select>
+        </div>
+        <div class="calc-field">
+          <label for="avgWeight">Bobot Rata-rata Indukan (g/ekor)</label>
+          <input type="number" id="avgWeight" min="10" max="300" step="5" value="60">
+        </div>
+        <div class="calc-field">
+          <label for="feedRate">Pakan Harian (% Bobot Tubuh)</label>
+          <input type="number" id="feedRate" min="0.5" max="10" step="0.5" value="3">
+        </div>
+      </div>
+
+      <div class="calc-results" aria-live="polite">
+        <div class="calc-stat"><span>Luas Kolam</span><strong id="outArea">6.0 m²</strong></div>
+        <div class="calc-stat"><span>Total Indukan (Seimbang)</span><strong id="outTotal">24 ekor</strong></div>
+        <div class="calc-stat"><span>Jantan : Betina</span><strong id="outSplit">6 : 18</strong></div>
+        <div class="calc-stat"><span>Anjuran Sarang</span><strong id="outShelter">24 titik</strong></div>
+        <div class="calc-stat"><span>Perkiraan Berat Total</span><strong id="outBiomass">1.44 kg</strong></div>
+        <div class="calc-stat"><span>Pakan Harian</span><strong id="outFeed">43.2 g/hari</strong></div>
+      </div>
+      <div class="calc-note" id="calcNote">
+        Target awal: 24 ekor. Dipakai 24 ekor (6 paket perbandingan 1:3). Bagi pakan 1–2x/hari.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Catatan Pemilihan Indukan</h2>
+      <ul>
+        <li><strong>Umur &amp; ukuran:</strong> Anak atau remaja awal sering belum memunculkan tanda merah.</li>
+        <li><strong>Tumbuh capit baru:</strong> Capit yang putus lalu tumbuh lagi bisa memudar atau belum berwarna.</li>
+        <li><strong>Kondisi air &amp; pakan:</strong> Masa ganti kulit, stres, atau pakan tertentu bisa memengaruhi warna.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn primary" href="https://wa.me/6282228882257?text=Halo%20bro%2C%20saya%20mau%20tanya%20info%20budidaya%20lobster%20capit%20merah." target="_blank" rel="noopener noreferrer">Tanya lewat WhatsApp</a>
+        <a class="btn" href="../index.html">Kembali ke Beranda</a>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const lenEl = document.getElementById("poolLength");
+      const widEl = document.getElementById("poolWidth");
+      const denEl = document.getElementById("poolDensity");
+      const ratEl = document.getElementById("femaleRatio");
+      const wgtEl = document.getElementById("avgWeight");
+      const frEl = document.getElementById("feedRate");
+
+      const outArea = document.getElementById("outArea");
+      const outTotal = document.getElementById("outTotal");
+      const outSplit = document.getElementById("outSplit");
+      const outShelter = document.getElementById("outShelter");
+      const outBiomass = document.getElementById("outBiomass");
+      const outFeed = document.getElementById("outFeed");
+      const calcNote = document.getElementById("calcNote");
+
+      function hitungIndukan() {
+        const panjang = Math.max(0, Number(lenEl.value) || 0);
+        const lebar = Math.max(0, Number(widEl.value) || 0);
+        const kepadatan = Math.max(0, Number(denEl.value) || 0);
+        const rasioBetina = Math.max(1, Number(ratEl.value) || 3);
+        const bobotRata = Math.max(0, Number(wgtEl.value) || 0);
+        const persenPakan = Math.max(0, Number(frEl.value) || 0);
+
+        const luas = panjang * lebar;
+        const targetMentah = Math.floor(luas * kepadatan);
+        const ukuranSet = 1 + rasioBetina;
+        const jumlahSet = targetMentah >= ukuranSet ? Math.floor(targetMentah / ukuranSet) : 0;
+
+        const jantan = jumlahSet;
+        const betina = jumlahSet * rasioBetina;
+        const totalTerpakai = jantan + betina;
+        const biomassaGram = totalTerpakai * bobotRata;
+        const pakanGram = biomassaGram * (persenPakan / 100);
+
+        outArea.textContent = `${luas.toFixed(1)} m²`;
+        outTotal.textContent = `${totalTerpakai} ekor`;
+        outSplit.textContent = `${jantan} : ${betina}`;
+        outShelter.textContent = `${totalTerpakai} titik`;
+        outBiomass.textContent = `${(biomassaGram / 1000).toFixed(2)} kg`;
+        outFeed.textContent = `${pakanGram.toFixed(1)} g/hari`;
+
+        if (luas === 0 || kepadatan === 0) {
+          calcNote.textContent = "Masukkan panjang, lebar, dan kepadatan lebih dari 0.";
+        } else if (jumlahSet === 0) {
+          calcNote.textContent = `Target awal ${targetMentah} ekor belum cukup untuk 1 paket perbandingan 1:${rasioBetina} (${ukuranSet} ekor).`;
+        } else {
+          const perSesi = (pakanGram / 2).toFixed(1);
+          calcNote.textContent = `Target awal: ${targetMentah} ekor. Dipakai ${totalTerpakai} ekor (${jumlahSet} paket perbandingan 1:${rasioBetina}). Jika dibagi 2 waktu beri makan: ~${perSesi} g/waktu.`;
+        }
+      }
+
+      [lenEl, widEl, denEl, ratEl, wgtEl, frEl].forEach((el) => {
+        el.addEventListener("input", hitungIndukan);
+        el.addEventListener("change", hitungIndukan);
+      });
+
+      hitungIndukan();
+    })();
+  </script>
+</body>
+</html>

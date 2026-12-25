@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+    <meta name="description" content="Profil & Alamat — ID LOBSTER Farm — dokumentasi, edukasi, dan informasi budidaya Red Claw dari ID LOBSTER Farm.">
+  <meta name="theme-color" content="#07110f">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil &amp; Alamat — ID LOBSTER Farm</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0c0d10;
+      --elevated: #1c1e24;
+      --border: #262626;
+      --text: #f5f5f5;
+      --muted: #a8a8a8;
+      --accent: #0095f6;
+      --wa: #25d366;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 22px 16px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .nav-btn {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .nav-btn:hover { background: var(--elevated); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    .profile-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .avatar {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent);
+      background: var(--elevated);
+    }
+
+    h1 { margin: 0 0 4px; font-size: 22px; }
+    .handle { color: var(--muted); font-size: 13px; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .stat {
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .stat strong { display: block; font-size: 17px; }
+    .stat span { font-size: 12px; color: var(--muted); }
+
+    .info-list {
+      margin: 12px 0;
+      padding-left: 18px;
+      color: #d4d4d4;
+      font-size: 14px;
+    }
+
+    .info-list li { margin-bottom: 6px; }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .btn {
+      padding: 10px 15px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.wa { background: var(--wa); color: #000; }
+    .btn.ghost { background: var(--elevated); color: var(--text); border: 1px solid var(--border); }
+
+    .mini-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .mini-grid a {
+      display: block;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--elevated);
+    }
+
+    .mini-grid img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (max-width: 560px) {
+      .stats, .mini-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar" aria-label="Navigasi halaman">
+      <a class="nav-btn" href="../index.html">← Beranda</a>
+      <a class="nav-btn" href="cari.html">Cari</a>
+      <a class="nav-btn" href="edukasi-redclaw.html">Edukasi Sexing</a>
+      <a class="nav-btn" href="album-redclaw-01.html">Album 01</a>
+      <a class="nav-btn" href="album-redclaw-02.html">Album 02</a>
+      <a class="nav-btn" href="reels-budidaya.html">Reels</a>
+      <a class="nav-btn" href="kunjungan.html">Form Kunjungan</a>
+      <a class="nav-btn" href="aktivitas.html">Aktivitas</a>
+    </nav>
+
+    <section class="card" id="alamat">
+      <div class="profile-head">
+        <img
+          class="avatar"
+          src="../Assets/logiprofiidlobster.jpg"
+          alt="Avatar ID LOBSTER Farm"
+        >
+        <div>
+          <h1>ID LOBSTER Farm ✓</h1>
+          <div class="handle">@id_lobster_farm · Budidaya Red Claw Crayfish</div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>2 Batch</strong><span>Dokumentasi Aktif</span></div>
+        <div class="stat"><strong>11 Story</strong><span>Panduan &amp; Proses</span></div>
+        <div class="stat"><strong>08.00–17.00</strong><span>Jam Operasional</span></div>
+      </div>
+
+      <ul class="info-list">
+        <li><strong>Alamat Farm:</strong> Area Kabupaten Sukabumi, Jawa Barat (detail patokan &amp; shareloc dikirim saat konfirmasi jadwal).</li>
+        <li><strong>Layanan:</strong> Edukasi sexing indukan, dokumentasi batch, konsultasi kolam, dan reservasi kunjungan.</li>
+        <li><strong>Hari Buka:</strong> Senin – Minggu (disarankan booking lewat Form Kunjungan).</li>
+      </ul>
+
+      <div class="actions">
+        <a class="btn primary" href="kunjungan.html">Isi Form Kunjungan</a>
+        <a class="btn wa" href="https://wa.me/6282228882257?text=Halo%20ID%20LOBSTER%20Farm%2C%20saya%20minta%20info%20alamat%20dan%20kunjungan." target="_blank" rel="noopener noreferrer">Chat WhatsApp</a>
+        <a class="btn ghost" href="edukasi-redclaw.html">Buka Edukasi Sexing</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 12px;font-size:16px;">Cuplikan Dokumentasi</h2>
+      <div class="mini-grid">
+        <a href="album-redclaw-01.html">
+          <img src="../Assets/2pejantansatubetina.jpg" alt="Batch 01">
+        </a>
+        <a href="album-redclaw-02.html">
+          <img src="../Assets/kolamterpal.jpg" alt="Batch 02">
+        </a>
+        <a href="edukasi-redclaw.html">
+          <img src="../Assets/betina dan pejantan.jpg" alt="Edukasi">
+        </a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
