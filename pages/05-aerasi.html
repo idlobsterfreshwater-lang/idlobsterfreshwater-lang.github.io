@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+    <meta name="description" content="05 Aerasi — ID LOBSTER Farm — dokumentasi, edukasi, dan informasi budidaya Red Claw dari ID LOBSTER Farm.">
+  <meta name="theme-color" content="#07110f">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05 Aerasi — ID LOBSTER Farm</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0c0d10;
+      --elevated: #1c1e24;
+      --border: #262626;
+      --text: #f5f5f5;
+      --muted: #a8a8a8;
+      --accent: #0095f6;
+      --story-grad: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 22px 16px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .nav-btn {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .nav-btn:hover { background: var(--elevated); }
+
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    .story-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .ring {
+      width: 48px;
+      height: 48px;
+      padding: 2.5px;
+      border-radius: 50%;
+      background: var(--story-grad);
+      flex: 0 0 48px;
+    }
+
+    .ring img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--bg);
+      background: var(--elevated);
+    }
+
+    h1 { margin: 0; font-size: 20px; }
+    .sub { color: var(--muted); font-size: 12px; }
+
+    .media {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #111318;
+      display: block;
+    }
+
+    .summary {
+      margin: 14px 0 8px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      font-size: 14px;
+      color: #e5e5e5;
+    }
+
+    .points {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      color: #d4d4d4;
+      font-size: 14px;
+    }
+
+    .points li { margin-bottom: 8px; }
+
+    .pager {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .pager a {
+      flex: 1;
+      text-align: center;
+      padding: 10px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      background: var(--elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .pager a.next {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar" aria-label="Navigasi story">
+      <a class="nav-btn" href="../index.html">← Beranda</a>
+      <a class="nav-btn" href="01-indukan.html">01 Indukan</a>
+      <a class="nav-btn" href="04-kolam.html">04 Kolam</a>
+      <a class="nav-btn" href="edukasi-redclaw.html">Edukasi Sexing</a>
+      <a class="nav-btn" href="reels-budidaya.html">Reels</a>
+    </nav>
+
+    <section class="story-card">
+      <div class="story-head">
+        <div class="ring">
+          <img src="../Assets/batch-03.jpg" alt="aerasi_rc" onerror="this.onerror=null;this.src='https://picsum.photos/seed/rc05/160';">
+        </div>
+        <div>
+          <h1>05 — Sistem Aerasi (aerasi_rc)</h1>
+          <div class="sub">ID LOBSTER Farm · Oksigen terlarut &amp; sirkulasi dasar</div>
+        </div>
+      </div>
+
+      <img
+        class="media"
+        src="../Assets/batch-03.jpg"
+        alt="Dokumentasi sistem aerasi kolam Red Claw Crayfish"
+        onerror="this.onerror=null;this.src='https://picsum.photos/seed/rc05feed/800/1000';"
+      >
+
+      <div class="summary">
+        <strong>Ringkasan:</strong> Oksigen terlarut dan sirkulasi dasar mencegah stres, kematian massal, serta penumpukan zona mati di sudut kolam.
+      </div>
+
+      <ul class="points">
+        <li><strong>Distribusi titik:</strong> Sebarkan airstone/diffuser merata agar arus menjangkau dasar kolam, bukan hanya permukaan.</li>
+        <li><strong>Keseimbangan arus:</strong> Jaga gelembung tetap stabil tanpa membuat pusaran terlalu keras yang menguras energi burayak/indukan.</li>
+        <li><strong>Perawatan media:</strong> Bersihkan kerak atau lumut pada airstone secara berkala agar debit udara tidak turun diam-diam.</li>
+        <li><strong>Kontinjensi daya:</strong> Siapkan rencana cadangan (UPS/genset/jalur baterai) untuk mengantisipasi pemadaman listrik.</li>
+      </ul>
+
+      <div class="pager">
+        <a href="04-kolam.html">← 04 Kolam</a>
+        <a class="next" href="06-pakan.html">Lanjut: 06 Pakan →</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
