@@ -1,35 +1,67 @@
-# ID LOBSTER Farm — Website
+# ID LOBSTER — Modern Aquaculture Corporate
 
-Website statis berbasis HTML, CSS, dan JavaScript.
+Website statis multi-page berbahasa Indonesia. Jalankan dengan membuka `index.html` atau melalui server lokal (mis. `python -m http.server 8000`).
 
-## Menjalankan secara lokal
-1. Ekstrak ZIP.
-2. Buka folder `WEB INSTAGRAM`.
-3. Buka `index.html` di browser (Chrome/Edge/Firefox).
+## Struktur
+```text
+id-lobster-modern/
+├── index.html
+├── tentang.html
+├── budidaya.html
+├── kemitraan.html
+├── keuntungan-mitra.html
+├── ekspor-kkp.html
+├── produk.html
+├── galeri.html
+├── faq.html
+├── kontak.html
+├── css/
+│   ├── tokens.css
+│   ├── layout.css
+│   └── components.css
+├── js/
+│   ├── nav.js
+│   ├── hero-slider.js
+│   ├── roi-calculator.js
+│   └── form-router.js
+├── assets/
+│   ├── img/
+│   │   ├── hero-1.png
+│   │   ├── hero-2.jpeg
+│   │   ├── hero-3.jpg
+│   │   ├── hero-4.jpg
+│   │   └── farm/
+│   └── video/
+└── README.md
+```
 
-Untuk pengujian yang lebih konsisten, jalankan server lokal dari folder tersebut:
-- Python: `python -m http.server 8000`
-- Buka `http://localhost:8000`
+## Mapping aset dari `ID-LOBSTER-Farm-Update-Lokasi.zip`
+| File sumber | Tujuan |
+|---|---|
+| `Assets/wallpaperselamatdatang.png` | `assets/img/hero-1.png` |
+| `Assets/WhatsApp Image 2026-12-26 at 08.41.55.jpeg` | `assets/img/hero-2.jpeg` |
+| `Assets/images.jpg` | `assets/img/hero-3.jpg` |
+| `Assets/lobsterdidlaamaquarium.jpg` | `assets/img/hero-4.jpg` |
+| `Assets/kolamterpal.jpg` | `assets/img/farm/kolam-terpal.jpg` |
+| `Assets/betina dan pejantan.jpg` | `assets/img/farm/betina-pejantan.jpg` |
+| `Assets/2pejantansatubetina.jpg` | `assets/img/farm/seleksi-indukan.jpg` |
+| `Assets/redclaw-betina.jpg`, `Assets/redclaw-jantan.jpg` | `assets/img/farm/` |
+| `Assets/burayak.jpg` | `assets/img/farm/burayak.jpg` |
+| `Assets/kontrolair.jpg`, `Assets/kontrolphair.jpg` | `assets/img/farm/` |
+| `Assets/WhatsApp Image 2026-12-26 at 08.43.27.jpeg` | `assets/img/farm/dokumentasi-084327.jpeg` |
+| `Assets/*.mp4` | `assets/video/farm-dokumentasi-1..N.mp4` |
 
-## Publikasi
-Unggah seluruh isi folder `WEB INSTAGRAM` ke document root hosting (umumnya `public_html`). Pastikan `index.html` berada di document root.
+Arsip HTML/CSS lama tidak dipakai sebagai halaman utama. Video dokumentasi dipertahankan di folder assets/video dan dapat disematkan sesuai kebutuhan editorial.
 
-## Fitur yang tersedia
-- Feed bergaya Instagram dan navigasi story.
-- Halaman edukasi Red Claw.
-- Album dokumentasi, reels, aktivitas, pencarian, profil, dan form kunjungan.
-- Form kunjungan menyimpan data di browser (localStorage) dan dapat disiapkan untuk dikirim melalui WhatsApp.
+## Catatan lokasi & legalitas
+Titik Google Maps yang ditemukan di `pages/lokasi.html` pada ZIP dipakai pada halaman Tentang dan Kontak: `https://maps.app.goo.gl/XummuLxd6BjFrta88?g_st=awb`. Nama alamat administratif dan dokumen legalitas tidak ditemukan dalam halaman lokasi yang tersedia, sehingga ditampilkan sebagai item verifikasi/placeholder, bukan klaim.
 
-## Catatan penting sebelum dipublikasikan
-- File `Assets/batch-01.jpg`, `batch-02.jpg`, dan `batch-03.jpg` adalah placeholder karena foto batch tersebut tidak ada di ZIP sumber. Ganti dengan foto dokumentasi asli.
-- Konten video eksternal dan link sosial perlu diperiksa/diperbarui sesuai akun dan materi resmi farm.
-- Form kunjungan saat ini tidak mengirim data ke server/database. Pengunjung dapat menyimpan data di browser atau mengirim detail melalui WhatsApp.
-- Alamat farm di halaman profil hanya menyebut area Kabupaten Sukabumi; tambahkan alamat/patokan final bila memang ingin ditampilkan publik.
-- Website ini belum memiliki backend, dashboard admin, autentikasi, atau database.
+## Fitur
+- Header sticky, mega-menu desktop, drawer navigasi mobile.
+- Hero slider empat slide, jeda saat hover/fokus, tombol panah dan dot, reduced-motion support; slide pertama eager/high priority dan slide lain lazy.
+- Kalkulator omzet, selisih omzet-biaya, dan ROI sederhana berbasis input.
+- Form mitra dan export inquiry terpisah, diteruskan ke WhatsApp `+62 822-2888-2257`.
+- Filter galeri berdasarkan fase.
 
-## Struktur utama
-- `index.html` — beranda/feed
-- `style.css` — stylesheet utama
-- `script.js` — progressive enhancement
-- `pages/` — halaman isi
-- `Assets/` — gambar
+## Batasan penting
+Form saat ini memakai WhatsApp sebagai kanal pengiriman; belum ada backend/database. Kalkulator adalah simulasi kasar, bukan jaminan keuntungan. Klaim legalitas, sertifikasi, status binaan, ketersediaan produk, harga, dan buyback tidak dibuat tanpa dokumen/konfirmasi.
