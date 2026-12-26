@@ -11,10 +11,15 @@
 .resource-nav a[aria-current=page] { border-color: #68d7c0; color: #68d7c0; }
 
 /* Menu pill */
+.farm-resource-links,
+.farm-resource-links * {
+  box-sizing: border-box;
+}
+
 .farm-resource-links {
   width: 100%;
-  max-width: 460px;
-  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
   margin: 0 auto 18px;
   padding: 12px 0;
   display: flex;
@@ -30,6 +35,8 @@
   padding: 8px 14px;
   text-decoration: none;
   font-size: 14px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 .farm-resource-links a:hover { background: #29473c; }
 
