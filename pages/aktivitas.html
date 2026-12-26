@@ -1,195 +1,71 @@
 <!DOCTYPE html>
+
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-    <meta name="description" content="Aktivitas — ID LOBSTER Farm — dokumentasi, edukasi, dan informasi budidaya Red Claw dari ID LOBSTER Farm.">
-  <meta name="theme-color" content="#07110f">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aktivitas — ID LOBSTER Farm</title>
-  <style>
-    :root {
-      --bg: #000000;
-      --surface: #0c0d10;
-      --elevated: #1c1e24;
-      --border: #262626;
-      --text: #f5f5f5;
-      --muted: #a8a8a8;
-      --accent: #0095f6;
-    }
+<meta charset="utf-8"/>
+<meta content="Aktivitas — ID LOBSTER Farm — dokumentasi, edukasi, dan informasi budidaya Red Claw dari ID LOBSTER Farm." name="description"/>
+<meta content="#07110f" name="theme-color"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aktivitas — ID LOBSTER Farm</title>
 
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.5;
-    }
-
-    .wrap {
-      max-width: 740px;
-      margin: 0 auto;
-      padding: 22px 16px 64px;
-    }
-
-    .topbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
-    .nav-btn {
-      color: var(--text);
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 8px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-    }
-
-    .nav-btn:hover { background: var(--elevated); }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 16px;
-    }
-
-    h1 { margin: 0 0 6px; font-size: 22px; }
-    p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
-
-    .filter-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-
-    .filter-btn {
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--elevated);
-      color: var(--text);
-      font-size: 12px;
-      cursor: pointer;
-    }
-
-    .filter-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-      font-weight: 600;
-    }
-
-    .feed-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .notif {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 14px;
-      border-radius: 12px;
-      background: var(--elevated);
-      border: 1px solid var(--border);
-      text-decoration: none;
-      color: var(--text);
-    }
-
-    .notif:hover { border-color: var(--accent); }
-    .notif-title { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
-    .notif-sub { font-size: 12px; color: var(--muted); }
-    .notif-time { font-size: 11px; color: #7cc4ff; white-space: nowrap; font-weight: 600; }
-
-    .visit-box {
-      padding: 14px;
-      border-radius: 12px;
-      background: var(--elevated);
-      border: 1px solid var(--border);
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    .visit-box strong { color: var(--text); }
-  </style>
-<link rel="stylesheet" href="../resource.css"></head>
-<body>
-<div class="extra" style="padding-bottom:0"><div class="resource-nav-wrap"><nav class="resource-nav" aria-label="Menu pengembangan"><a href="../index.html">Beranda</a><a href="visi-misi.html">Visi &amp; Misi</a><a href="academy.html">Lobster Academy</a><a href="kemitraan.html">Kemitraan</a><a href="pemasaran-buyback.html">Pemasaran &amp; Buyback</a><a href="panduan-operasional.html">Panduan Operasional</a><a href="strategi-pengembangan.html">Strategi &amp; Roadmap</a><a href="lini-usaha.html">Lini Usaha</a><a href="ekosistem.html">Ekosistem</a><a href="kunjungan.html">Kunjungan</a><a href="kunjungan-mitra.html">Kunjungan Mitra</a><a href="lokasi.html">Lokasi Farm</a><a href="media-sosial.html">Media Sosial</a></nav></div></div>
-
-  <div class="wrap">
-    <nav class="topbar" aria-label="Navigasi halaman">
-      <a class="nav-btn" href="../index.html">← Beranda</a>
-      <a class="nav-btn" href="cari.html">Cari</a>
-      <a class="nav-btn" href="edukasi-redclaw.html">Edukasi Sexing</a>
-      <a class="nav-btn" href="album-redclaw-01.html">Dokumentasi Indukan</a>
-      <a class="nav-btn" href="kunjungan.html">Form Kunjungan</a>
-      <a class="nav-btn" href="profil.html">Profil</a>
-    </nav>
-
-    <section class="card">
-      <h1>Aktivitas &amp; Notifikasi</h1>
-      <p>Riwayat pembaruan batch, edukasi, dan jadwal kunjungan tersimpan di browser.</p>
-
-      <div class="filter-row">
-        <button type="button" class="filter-btn active" data-type="all">Semua</button>
-        <button type="button" class="filter-btn" data-type="batch">Batch</button>
-        <button type="button" class="filter-btn" data-type="edukasi">Edukasi</button>
-        <button type="button" class="filter-btn" data-type="kunjungan">Kunjungan</button>
-      </div>
-
-      <div class="feed-list" id="notifList">
-        <a class="notif" data-type="batch" href="album-redclaw-01.html">
-          <div>
-            <div class="notif-title">Dokumentasi Indukan diperbarui</div>
-            <div class="notif-sub">Foto indukan &amp; kolom catatan komentar aktif.</div>
-          </div>
-          <span class="notif-time">5 hari lalu</span>
-        </a>
-
-        <a class="notif" data-type="edukasi" href="edukasi-redclaw.html">
-          <div>
-            <div class="notif-title">Panduan Sexing &amp; Kalkulator Tebar</div>
-            <div class="notif-sub">Cek perbandingan jantan/betina dan estimasi pakan harian.</div>
-          </div>
-          <span class="notif-time">Info</span>
-        </a>
-
-        <a class="notif" data-type="batch" href="reels-budidaya.html">
-          <div>
-            <div class="notif-title">Reels Sirkulasi Kolam</div>
-            <div class="notif-sub">Video contoh aktivitas aerasi dan pergerakan lobster.</div>
-          </div>
-          <span class="notif-time">Video</span>
-        </a>
-
-        <a class="notif" data-type="kunjungan" href="kunjungan.html">
-          <div>
-            <div class="notif-title">Reservasi Kunjungan Farm</div>
-            <div class="notif-sub">Atur tanggal survei kolam atau pengambilan bibit.</div>
-          </div>
-          <span class="notif-time">Jadwal</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2 style="margin:0 0 8px;font-size:16px;">Jadwal Kunjungan Terakhir</h2>
-      <div class="visit-box" id="lastVisit">Belum ada jadwal kunjungan tersimpan.</div>
-    </section>
-  </div>
-
-  <script>
+<link href="../farm-site.css" rel="stylesheet"/><link href="../farm-pages.css" rel="stylesheet"/></head>
+<body><header class="site-head"><div class="shell head-inner"><a class="brand" href="../index.html"><img alt="" src="../Assets/logiprofiidlobster.jpg"/>ID LOBSTER Farm</a><nav aria-label="Menu utama" class="main-nav"><a href="../pages/edukasi-redclaw.html">Budidaya</a><a href="../index.html#produk">Produk</a><a href="../pages/kemitraan.html">Kemitraan</a><a href="../pages/pemasaran-buyback.html">B2B &amp; Ekspor</a><a href="../index.html#kontak">Kontak</a></nav></div></header>
+<div class="extra" style="padding-bottom:0"><div class="resource-nav-wrap"><nav aria-label="Menu pengembangan" class="resource-nav"><a href="../index.html">Beranda</a><a href="visi-misi.html">Visi &amp; Misi</a><a href="academy.html">Lobster Academy</a><a href="kemitraan.html">Kemitraan</a><a href="pemasaran-buyback.html">Pemasaran &amp; Buyback</a><a href="panduan-operasional.html">Panduan Operasional</a><a href="strategi-pengembangan.html">Strategi &amp; Roadmap</a><a href="lini-usaha.html">Lini Usaha</a><a href="ekosistem.html">Ekosistem</a><a href="kunjungan.html">Kunjungan</a><a href="kunjungan-mitra.html">Kunjungan Mitra</a><a href="lokasi.html">Lokasi Farm</a><a href="media-sosial.html">Media Sosial</a></nav></div></div>
+<div class="wrap">
+<nav aria-label="Navigasi halaman" class="topbar">
+<a class="nav-btn" href="../index.html">← Beranda</a>
+<a class="nav-btn" href="cari.html">Cari</a>
+<a class="nav-btn" href="edukasi-redclaw.html">Edukasi Sexing</a>
+<a class="nav-btn" href="album-redclaw-01.html">Dokumentasi Indukan</a>
+<a class="nav-btn" href="kunjungan.html">Form Kunjungan</a>
+<a class="nav-btn" href="profil.html">Profil</a>
+</nav>
+<section class="card">
+<h1>Aktivitas &amp; Notifikasi</h1>
+<p>Riwayat pembaruan batch, edukasi, dan jadwal kunjungan tersimpan di browser.</p>
+<div class="filter-row">
+<button class="filter-btn active" data-type="all" type="button">Semua</button>
+<button class="filter-btn" data-type="batch" type="button">Batch</button>
+<button class="filter-btn" data-type="edukasi" type="button">Edukasi</button>
+<button class="filter-btn" data-type="kunjungan" type="button">Kunjungan</button>
+</div>
+<div class="feed-list" id="notifList">
+<a class="notif" data-type="batch" href="album-redclaw-01.html">
+<div>
+<div class="notif-title">Dokumentasi Indukan diperbarui</div>
+<div class="notif-sub">Foto indukan &amp; kolom catatan komentar aktif.</div>
+</div>
+<span class="notif-time">5 hari lalu</span>
+</a>
+<a class="notif" data-type="edukasi" href="edukasi-redclaw.html">
+<div>
+<div class="notif-title">Panduan Sexing &amp; Kalkulator Tebar</div>
+<div class="notif-sub">Cek perbandingan jantan/betina dan estimasi pakan harian.</div>
+</div>
+<span class="notif-time">Info</span>
+</a>
+<a class="notif" data-type="batch" href="reels-budidaya.html">
+<div>
+<div class="notif-title">Reels Sirkulasi Kolam</div>
+<div class="notif-sub">Video contoh aktivitas aerasi dan pergerakan lobster.</div>
+</div>
+<span class="notif-time">Video</span>
+</a>
+<a class="notif" data-type="kunjungan" href="kunjungan.html">
+<div>
+<div class="notif-title">Reservasi Kunjungan Farm</div>
+<div class="notif-sub">Atur tanggal survei kolam atau pengambilan bibit.</div>
+</div>
+<span class="notif-time">Jadwal</span>
+</a>
+</div>
+</section>
+<section class="card">
+<h2 style="margin:0 0 8px;font-size:16px;">Jadwal Kunjungan Terakhir</h2>
+<div class="visit-box" id="lastVisit">Belum ada jadwal kunjungan tersimpan.</div>
+</section>
+</div>
+<script>
     (function () {
       const btns = [...document.querySelectorAll(".filter-btn")];
       const items = [...document.querySelectorAll(".notif")];
@@ -215,5 +91,5 @@
       } catch {}
     })();
   </script>
-</body>
+<footer class="foot" id="kontak"><div class="shell"><div class="panels"><div><h3>Jelajahi</h3><p><a href="../pages/edukasi-redclaw.html">Budidaya</a> · <a href="../index.html#produk">Produk</a> · <a href="../index.html#bandingkan">Bandingkan</a></p><a href="../pages/academy.html">Lobster Academy</a> · <a href="../pages/profil.html">Profil</a> · <a href="../arsip-feed.html">Arsip dokumentasi</a></div><div><h3>Kemitraan &amp; B2B</h3><p><a href="../pages/kemitraan.html">Paket Budidaya</a></p><p><a href="../pages/pemasaran-buyback.html">Suplai Resto &amp; Buyer</a></p><a href="https://wa.me/6282228882257?text=Halo%20ID%20LOBSTER%20Farm%2C%20saya%20ingin%20konsultasi.">Minta Quotation</a></div><div><h3>Kontak</h3><p><a href="https://wa.me/6282228882257?text=Halo%20ID%20LOBSTER%20Farm%2C%20saya%20ingin%20konsultasi.">WhatsApp Resmi</a></p><p><a href="../pages/kunjungan.html">Jadwal Kunjungan</a></p><a href="../pages/lokasi.html">Jawa Barat, Indonesia</a></div></div><p>Stok, ongkir, persyaratan tujuan, dan skema kerja sama mengikuti konfirmasi tertulis.</p></div></footer></body>
 </html>

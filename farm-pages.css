@@ -1,5 +1,55 @@
-/* Farm website theme for interior pages */
-:root{color-scheme:light!important;--bg:#f4f6f2!important;--surface:#fff!important;--elevated:#e2ebe3!important;--panel:#fff!important;--border:#d4dfd4!important;--line:#d4dfd4!important;--text:#20342e!important;--muted:#496255!important;--accent:#285b40!important;--badge:#a04730!important;--story-grad:none!important}
-body,html{background:#f4f6f2!important;color:#20342e!important;scrollbar-width:auto!important}body{font-family:system-ui,-apple-system,Segoe UI,sans-serif!important}
-.resource-nav-wrap{background:#16372e;padding:10px 16px}.resource-nav{display:flex;flex-wrap:wrap;gap:7px;max-width:1200px;margin:0 auto!important;padding:4px 0!important;border:0!important}.resource-nav a,.resource-nav a:visited{background:#244b3e!important;color:#fff!important;border:1px solid #557767!important;border-radius:6px!important;padding:7px 11px!important;text-decoration:none!important;font-size:14px}.resource-nav a:hover,.resource-nav a[aria-current=page]{background:#e2ebe3!important;color:#16372e!important}
-.wrap{max-width:1100px!important}.card,.story-card,.post,.extra section,.tiles article{background:#fff!important;color:#20342e!important;border:1px solid #d4dfd4!important;border-radius:12px!important;box-shadow:none!important}.story-head,.profile-head{background:transparent!important}.ring{background:none!important;border:0!important;padding:0!important}.ring img,.avatar{border-radius:8px!important}.topbar{background:transparent!important;flex-wrap:wrap!important}.nav-btn,.btn,.cta{border-radius:7px!important}.nav-btn,.nav-btn:visited{background:#e2ebe3!important;color:#244739!important;border:1px solid #b9cbbd!important;text-decoration:none!important}.sub,.handle,.summary,.points,.info-list,.stat,.extra p{color:#496255!important}.summary,.stat{background:#e2ebe3!important;border-color:#d4dfd4!important}.extra small{color:#496b56!important}.extra a{color:#285b40}.extra nav a,.extra .cta{background:#fff;color:#244739;border-color:#b9cbbd}.extra .resource-nav a{color:#fff}.extra{padding-bottom:24px}form input,form select,form textarea{background:#fff!important;color:#20342e!important;border-color:#b9cbbd!important}form label{color:#20342e!important}.media{border-radius:8px!important}
+
+/* Shared subpage theme — based on farm-site.css */
+:root{color-scheme:light;--bg:#f4f6f2;--surface:#fff;--elevated:#e2ebe3;--border:#d4dfd4;--text:#20342e;--muted:#486455;--accent:#194b38}
+body{background:var(--bg);color:var(--text)}
+a{color:#23583d;text-decoration:none}
+a:hover{color:#16372e;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #62866c;outline-offset:3px}
+.site-head a,.foot a{color:#fff}
+.site-head .main-nav a:hover,.site-head .main-nav a[aria-current=page]{background:#285442;border-radius:7px}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.extra,.wrap{width:min(1200px,calc(100% - 40px));max-width:none;margin:0 auto;padding:20px 0 36px}
+.extra:has(.resource-nav){padding:12px 0 0}
+.resource-nav-wrap{background:#e2ebe3;border-bottom:1px solid #c9d6cb;padding:10px 14px;border-radius:10px}
+.resource-nav,.topbar,.extra nav,.farm-resource-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;border:0;align-items:center}
+.resource-nav{margin:0}
+.resource-nav a,.topbar a,.extra nav a,.farm-resource-links a,.pager a,.cta{
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;
+ background:#fff;color:#244739;border:1px solid #b9cbbd;border-radius:8px;
+ padding:8px 13px;font-size:14px;font-weight:600;text-decoration:none;line-height:1.4;
+}
+.resource-nav a:hover,.topbar a:hover,.extra nav a:hover,.farm-resource-links a:hover,.pager a:hover,.cta:hover,
+.resource-nav a[aria-current=page],.extra nav a[aria-current=page],.pager a.next{
+ background:#194b38;color:#fff;border-color:#194b38
+}
+.wrap{max-width:900px}
+.story-card,.extra section{background:#fff;border:1px solid var(--border);border-radius:12px;padding:22px;margin:0 0 20px;overflow-wrap:anywhere}
+.story-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.ring{width:48px;height:48px;flex:0 0 48px;border-radius:50%;padding:3px;background:#73977e}
+.ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid white}
+h1,h2,h3{color:#203e31;line-height:1.2}
+h1{font-size:clamp(30px,5vw,58px);margin:10px 0}
+h2{font-size:clamp(24px,3vw,36px);margin:0 0 14px}
+h3{font-size:21px;margin:0 0 8px}
+.story-head h1{font-size:clamp(22px,3vw,32px);margin:0}
+.sub,figcaption,small{color:#486455}
+.sub,figcaption{font-size:14px}
+small{font-weight:700;letter-spacing:.06em}
+.extra header{max-width:900px;margin:12px 0 24px}
+.extra p,.points{color:#344b40}
+.media{width:100%;max-height:680px;aspect-ratio:4/5;object-fit:contain;display:block;background:#e2ebe3;border:1px solid var(--border);border-radius:12px}
+.summary{margin:14px 0;padding:14px;background:#e2ebe3;border:1px solid var(--border);border-radius:10px;color:#20342e}
+.points{padding-left:22px}.points li,li{margin:8px 0}
+.points a,.extra section a:not(.cta),.story-card li a{color:#23583d;font-weight:600;text-decoration:underline;text-decoration-color:#9ab7a2;text-underline-offset:3px}
+.pager{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}.pager a{flex:1}
+.tiles,.visit-grid,.visit-gallery,.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:14px}
+.tiles article,.panel{background:#f4f6f2;border:1px solid var(--border);border-radius:12px;padding:16px}
+figure{margin:16px 0}figure img,.visit-gallery video{width:100%;max-height:480px;object-fit:contain;border-radius:12px;background:#e2ebe3}
+form label{display:block;color:#20342e;font-weight:600;margin:10px 0}
+form input,form select,form textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #b9cbbd;border-radius:8px;background:white;color:#20342e;font:inherit}
+form button,button{font:inherit;cursor:pointer}
+form button{background:#194b38;color:white;border:1px solid #194b38;border-radius:8px;padding:10px 16px}
+details{background:white;border:1px solid var(--border);border-radius:10px;padding:14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:600px){.extra,.wrap{width:calc(100% - 24px);padding:14px 0 24px}.story-card,.extra section{padding:14px}.resource-nav-wrap{padding:8px}.resource-nav a,.topbar a,.extra nav a{font-size:13px;padding:7px 10px}}

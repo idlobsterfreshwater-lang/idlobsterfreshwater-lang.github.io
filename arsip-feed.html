@@ -775,11 +775,7 @@
 </div>
 </header>
 <div class="post-media-wrapper">
-<a class="post-media-link" data-slides='[
-                {"type":"image","src":"Assets/2pejantansatubetina.jpg","fallback":"Assets/logiprofiidlobster.jpg","href":"pages/album-redclaw-01.html","alt":"Dokumentasi batch 01 indukan Red Claw Crayfish di ID LOBSTER Farm"},
-                {"type":"image","src":"Assets/kontrolair.jpg","fallback":"Assets/logiprofiidlobster.jpg","href":"pages/kontrol-kualitas-air.html","alt":"Kontrol kualitas air"},
-                {"type":"image","src":"Assets/images.jpg","href":"pages/reels-budidaya.html","alt":"Video contoh budidaya Red Claw Crayfish"}
-              ]' href="pages/album-redclaw-01.html">
+<a class="post-media-link" data-slides='[{"type": "image", "src": "Assets/2pejantansatubetina.jpg", "fallback": "Assets/logiprofiidlobster.jpg", "href": "pages/album-redclaw-01.html", "alt": "Dokumentasi batch 01 indukan Red Claw Crayfish di ID LOBSTER Farm"}, {"type": "image", "src": "Assets/kontrolair.jpg", "fallback": "Assets/logiprofiidlobster.jpg", "href": "pages/kontrol-kualitas-air.html", "alt": "Kontrol kualitas air"}, {"type": "image", "src": "Assets/images.jpg", "href": "pages/reels-budidaya.html", "alt": "Video contoh budidaya Red Claw Crayfish"}, {"type": "video", "src": "farm-dokumentasi-1.mp4", "poster": "Assets/kolamterpal.jpg", "href": "pages/reels-budidaya.html", "alt": "Dokumentasi farm 1"}, {"type": "video", "src": "farm-dokumentasi-2.mp4", "poster": "Assets/kolamterpal.jpg", "href": "pages/reels-budidaya.html", "alt": "Dokumentasi farm 2"}, {"type": "video", "src": "farm-dokumentasi-3.mp4", "poster": "Assets/kolamterpal.jpg", "href": "pages/reels-budidaya.html", "alt": "Dokumentasi farm 3"}, {"type": "video", "src": "farm-dokumentasi-4.mp4", "poster": "Assets/kolamterpal.jpg", "href": "pages/reels-budidaya.html", "alt": "Dokumentasi farm 4"}]' href="pages/album-redclaw-01.html">
 <img alt="Dokumentasi batch 01 indukan Red Claw Crayfish di ID LOBSTER Farm" class="post-media-img" src="Assets/2pejantansatubetina.jpg"/>
 <video class="post-media-video" loop="" muted="" playsinline="" preload="metadata" style="display:none;"></video>
 </a>
@@ -888,10 +884,13 @@
       const prevSlideBtn = card.querySelector(".carousel-prev");
       const nextSlideBtn = card.querySelector(".carousel-next");
       const muteBtn = card.querySelector(".media-mute-btn");
-      const dots = [...card.querySelectorAll(".dot")];
+      
 
       let slides = [];
       try { slides = JSON.parse(link?.dataset.slides || "[]"); } catch { slides = []; }
+      const dotWrap = card.querySelector(".carousel-dots");
+      dotWrap.innerHTML = "";
+      const dots = slides.map(() => { const d = document.createElement("span"); d.className="dot"; dotWrap.append(d); return d; });
       let idx = 0;
 
       function syncMuteButton() {
@@ -915,14 +914,16 @@
 
         if (current.type === "video" && video) {
           img.style.display = "none";
-          video.style.display = "block";
+          link.after(video); link.style.display = "none";
+          video.style.display = "block"; video.controls = true;
           if (current.poster) video.poster = current.poster;
-          if (video.src !== current.src) video.src = current.src;
+          if (video.getAttribute("src") !== current.src) video.src = current.src;
           video.muted = muteBtn?.getAttribute("aria-pressed") !== "false";
           video.play().catch(() => {});
         } else {
           if (video) {
             video.pause();
+            link.append(video); link.style.display = "block";
             video.style.display = "none";
           }
           img.style.display = "block";
@@ -997,7 +998,7 @@
             await navigator.share({ title: "ID LOBSTER Farm", url: target });
           } else if (navigator.clipboard) {
             await navigator.clipboard.writeText(target);
-          }
+          } else { showToast("Bagikan tidak tersedia"); return; }
           showToast("Tautan disalin");
         } catch {
           showToast("Bagikan dibatalkan");
@@ -1033,11 +1034,11 @@
  let i=0, timer;
  function show(n){ i=(n+slides.length)%slides.length; const [src,name,url]=slides[i]; img.src=src; img.alt=name; title.textContent=name; link.href=url; detail.href=url; count.textContent=(i+1)+' / '+slides.length; }
  function stop(){ clearInterval(timer); }
- function start(){ stop(); if(!document.hidden && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) timer=setInterval(()=>show(i+1),6000); }
+ function start(){ stop(); if(!document.hidden && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) timer=setInterval(()=>show(i+1),1000); }
  hero.querySelector('.hero-prev').onclick=()=>{show(i-1);start();};
  hero.querySelector('.hero-next').onclick=()=>{show(i+1);start();};
- hero.addEventListener('mouseenter',stop); hero.addEventListener('mouseleave',start);
- hero.addEventListener('focusin',stop); hero.addEventListener('focusout',e=>{if(!hero.contains(e.relatedTarget))start();});
+  
+ 
  document.addEventListener('visibilitychange',start); show(0); start();
 })();
 </script>
