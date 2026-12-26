@@ -639,17 +639,7 @@
 
 .topic-symbol{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#17252a;color:#9ed5cb;font-size:26px}
 </style>
-<link rel="stylesheet" href="resource.css"/>
-<style>
-@media (min-width:1001px){.farm-resource-links{grid-column:1 / -1;grid-row:4;}}
-@media (max-width:1000px){.ig-main .farm-hero{order:0;flex-shrink:0}.ig-main .stories-wrapper{order:1}.ig-main .feed-container{order:3}.ig-main .farm-resource-links{order:2;box-sizing:border-box;margin:0 auto 16px}.ig-main .farm-panel{order:4}}
-@media (max-width:768px){.farm-resource-links{gap:6px;padding:6px}.farm-resource-links a{font-size:12px;padding:7px 10px}.farm-hero{margin-top:0}}
-</style>
-<style>
-.farm-panel .farm-profile-link{display:block;margin:10px 0;}
-@media(max-width:1000px){.ig-main .feed-container{order:2}.ig-main .farm-resource-links{order:3;margin:16px auto 0;flex-shrink:0}}
-</style>
-</head>
+<link rel="stylesheet" href="resource.css"/>\n</head>
 <body>
 <div class="ig-shell">
 <!-- Sidebar Kiri -->
@@ -709,6 +699,18 @@
 </aside>
 <!-- Kolom Tengah -->
 <main class="ig-main" id="top">
+<aside class="farm-panel" aria-label="Profil dan dokumentasi farm">
+  <a class="farm-identity" href="pages/profil.html"><img src="Assets/logiprofiidlobster.jpg" alt="Logo ID LOBSTER Farm"><span><strong>ID LOBSTER Farm <span class="verified-badge">✓</span></strong><small>id_lobster_farm</small></span></a>
+  <p>Dokumentasi &amp; edukasi budidaya Red Claw Crayfish.</p>
+  <a class="farm-profile-link" href="pages/profil.html">Lihat profil farm →</a>
+  <div class="farm-divider"></div><a class="farm-profile-link" href="pages/lokasi.html">📍 Lokasi &amp; Google Maps</a><a class="farm-profile-link" href="pages/kunjungan-mitra.html">Album Kunjungan Mitra</a><a class="farm-profile-link" href="pages/media-sosial.html">Media Sosial</a>
+  <h2>Jelajahi budidaya</h2>
+  <nav class="farm-topics" aria-label="Topik budidaya">
+    <a href="pages/01-indukan.html">Indukan</a><a href="pages/02-breeding.html">Breeding</a><a href="pages/03-burayak.html">Burayak</a><a href="pages/04-kolam.html">Kolam</a><a href="pages/05-aerasi.html">Aerasi</a><a href="pages/edukasi-redclaw.html">Edukasi Red Claw</a><a href="pages/kontrol-kualitas-air.html">Kontrol Air</a><a href="pages/ekosistem.html">Ekosistem</a><a href="pages/pusat-pengembangan.html">Pusat Pengembangan</a><a href="pages/kemitraan.html">Kemitraan</a>
+  </nav>
+</aside>
+<nav class="farm-resource-links" aria-label="Menu pengembangan"><a href="pages/visi-misi.html">Visi &amp; Misi</a><a href="pages/academy.html">Lobster Academy</a><a href="pages/kemitraan.html">Kemitraan</a><a href="pages/pemasaran-buyback.html">Pemasaran &amp; Buyback</a><a href="pages/panduan-operasional.html">Panduan Operasional</a><a href="pages/strategi-pengembangan.html">Strategi &amp; Roadmap</a><a href="pages/lini-usaha.html">Lini Usaha</a><a href="pages/ekosistem.html">Ekosistem</a><a href="pages/kunjungan.html">Kunjungan</a><a href="pages/kunjungan-mitra.html">Kunjungan Mitra</a><a href="pages/lokasi.html">Lokasi Farm</a></nav>
+
 <section class="farm-hero" aria-label="Dokumentasi unggulan">
   <a class="hero-link" href="pages/01-indukan.html"><img src="Assets/2pejantansatubetina.jpg" alt="Indukan Red Claw"></a>
   <div class="hero-shade"></div>
@@ -717,20 +719,6 @@
   <button class="hero-next" type="button" aria-label="Banner berikutnya">›</button>
   <div class="hero-count" aria-live="polite"></div>
 </section>
-<aside class="farm-panel" aria-label="Profil dan dokumentasi farm">
-  <a class="farm-identity" href="pages/profil.html"><img src="Assets/logiprofiidlobster.jpg" alt="Logo ID LOBSTER Farm"><span><strong>ID LOBSTER Farm <span class="verified-badge">✓</span></strong><small>id_lobster_farm</small></span></a>
-  <p>Dokumentasi &amp; edukasi budidaya Red Claw Crayfish.</p>
-  <a class="farm-profile-link" href="pages/profil.html">Lihat profil farm →</a>
-  <div class="farm-divider"></div><a class="farm-profile-link" href="pages/kunjungan-mitra.html">Album Kunjungan Mitra</a>
-  <a class="farm-profile-link" href="pages/media-sosial.html">Media Sosial</a>
-  <h2>Jelajahi budidaya</h2>
-  <nav class="farm-topics" aria-label="Topik budidaya">
-    <a href="pages/01-indukan.html">Indukan</a><a href="pages/02-breeding.html">Breeding</a><a href="pages/03-burayak.html">Burayak</a><a href="pages/04-kolam.html">Kolam</a><a href="pages/05-aerasi.html">Aerasi</a><a href="pages/edukasi-redclaw.html">Edukasi Red Claw</a><a href="pages/kontrol-kualitas-air.html">Kontrol Air</a><a href="pages/ekosistem.html">Ekosistem</a><a href="pages/pusat-pengembangan.html">Pusat Pengembangan</a><a href="pages/kemitraan.html">Kemitraan</a>
-  </nav>
-</aside>
-
-
-
 <!-- Stories: 5 awal -> klik > muncul berikutnya -> klik < balik ke 5 awal -->
 <div aria-label="Dokumentasi Red Claw Crayfish" class="stories-wrapper" id="highlights">
 <button aria-label="Geser stories ke kiri" class="stories-nav-btn prev is-hidden" type="button">‹</button>
@@ -806,7 +794,6 @@
 </div>
 </article>
 </section>
-<nav class="farm-resource-links" aria-label="Menu pengembangan"><a href="pages/visi-misi.html">Visi &amp; Misi</a><a href="pages/academy.html">Lobster Academy</a><a href="pages/kemitraan.html">Kemitraan</a><a href="pages/pemasaran-buyback.html">Pemasaran &amp; Buyback</a><a href="pages/panduan-operasional.html">Panduan Operasional</a><a href="pages/strategi-pengembangan.html">Strategi &amp; Roadmap</a><a href="pages/lini-usaha.html">Lini Usaha</a><a href="pages/ekosistem.html">Ekosistem</a><a href="pages/kunjungan.html">Kunjungan</a><a href="pages/kunjungan-mitra.html">Kunjungan Mitra</a><a href="pages/lokasi.html">Lokasi Farm</a></nav>
 </main>
 </div>
 <!-- Tombol Floating WhatsApp -->
