@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+    <meta name="description" content="Cari — ID LOBSTER Farm — dokumentasi, edukasi, dan informasi budidaya Red Claw dari ID LOBSTER Farm.">
+  <meta name="theme-color" content="#07110f">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cari — ID LOBSTER Farm</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0c0d10;
+      --elevated: #1c1e24;
+      --border: #262626;
+      --text: #f5f5f5;
+      --muted: #a8a8a8;
+      --accent: #0095f6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 22px 16px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .nav-btn {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .nav-btn:hover { background: var(--elevated); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+
+    .search-box {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .search-box input {
+      flex: 1;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--elevated);
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+    }
+
+    .search-box input:focus { border-color: var(--accent); }
+
+    .search-box button {
+      padding: 0 16px;
+      border-radius: 12px;
+      border: 0;
+      background: var(--elevated);
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .tag-btn {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--elevated);
+      color: var(--text);
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .tag-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .results {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .result-item {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .result-item:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .result-cat {
+      display: inline-block;
+      font-size: 11px;
+      color: #7cc4ff;
+      font-weight: 700;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
+    .result-title { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .result-desc { font-size: 12px; color: var(--muted); }
+
+    .empty {
+      padding: 18px;
+      border-radius: 12px;
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+      display: none;
+    }
+  </style>
+<link rel="stylesheet" href="../resource.css"></head>
+<body>
+<div class="extra" style="padding-bottom:0"><div class="resource-nav-wrap"><nav class="resource-nav" aria-label="Menu pengembangan"><a href="../index.html">Beranda</a><a href="visi-misi.html">Visi &amp; Misi</a><a href="academy.html">Lobster Academy</a><a href="kemitraan.html">Kemitraan</a><a href="pemasaran-buyback.html">Pemasaran &amp; Buyback</a><a href="panduan-operasional.html">Panduan Operasional</a><a href="strategi-pengembangan.html">Strategi &amp; Roadmap</a><a href="lini-usaha.html">Lini Usaha</a><a href="ekosistem.html">Ekosistem</a><a href="kunjungan.html">Kunjungan</a><a href="kunjungan-mitra.html">Kunjungan Mitra</a><a href="lokasi.html">Lokasi Farm</a><a href="media-sosial.html">Media Sosial</a></nav></div></div>
+
+  <div class="wrap">
+    <nav class="topbar" aria-label="Navigasi halaman">
+      <a class="nav-btn" href="../index.html">← Beranda</a>
+      <a class="nav-btn" href="edukasi-redclaw.html">Edukasi Sexing</a>
+      <a class="nav-btn" href="album-redclaw-01.html">Dokumentasi Indukan</a>
+      <a class="nav-btn" href="reels-budidaya.html">Reels</a>
+      <a class="nav-btn" href="profil.html">Profil</a>
+    </nav>
+
+    <section class="card">
+      <h1>Cari Dokumentasi &amp; Panduan</h1>
+      <p>Ketik kata kunci (misalnya: indukan, sexing, pakan, sortir, video, kunjungan) atau pilih kategori.</p>
+
+      <div class="search-box">
+        <input id="q" type="search" placeholder="Cari halaman, batch, atau panduan..." autocomplete="off">
+        <button type="button" id="clearBtn">Reset</button>
+      </div>
+
+      <div class="tags" id="tags">
+        <button type="button" class="tag-btn active" data-cat="all">Semua</button>
+        <button type="button" class="tag-btn" data-cat="edukasi">Edukasi</button>
+        <button type="button" class="tag-btn" data-cat="album">Album</button>
+        <button type="button" class="tag-btn" data-cat="video">Video</button>
+        <button type="button" class="tag-btn" data-cat="story">Story</button>
+        <button type="button" class="tag-btn" data-cat="info">Info Farm</button>
+      </div>
+
+      <div class="results" id="results"></div>
+      <div class="empty" id="empty">Tidak ada halaman yang cocok dengan kata kunci tersebut.</div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const pages = [
+        { title: "Edukasi Sexing Red Claw", cat: "edukasi", href: "edukasi-redclaw.html", desc: "Ciri jantan vs betina, capit merah, dan kalkulator tebar." },
+        { title: "Dokumentasi Indukan", cat: "album", href: "album-redclaw-01.html", desc: "Dokumentasi foto batch 01 dan catatan komentar." },
+        { title: "Album Batch 02", cat: "album", href: "album-redclaw-02.html", desc: "Dokumentasi sortasi dan perbandingan capit batch 02." },
+        { title: "Reels Budidaya", cat: "video", href: "reels-budidaya.html", desc: "Video sirkulasi air dan aktivitas kolam." },
+        { title: "Profil & Alamat Farm", cat: "info", href: "profil.html", desc: "Jam operasional, lokasi, dan kontak WhatsApp." },
+        { title: "Form Kunjungan", cat: "info", href: "kunjungan.html", desc: "Jadwalkan kunjungan survei kolam atau ambil bibit." },
+        { title: "Aktivitas & Notifikasi", cat: "info", href: "aktivitas.html", desc: "Log pembaruan batch dan jadwal terbaru." },
+        { title: "01 - Indukan", cat: "story", href: "01-indukan.html", desc: "Story seleksi indukan siap pijak." },
+        { title: "02 - Breeding", cat: "story", href: "02-breeding.html", desc: "Story proses pemijahan dan rasio tebar." },
+        { title: "03 - Burayak", cat: "story", href: "03-burayak.html", desc: "Story perawatan burayak awal." },
+        { title: "04 - Kolam", cat: "story", href: "04-kolam.html", desc: "Story persiapan bak dan sarang." },
+        { title: "05 - Aerasi", cat: "story", href: "05-aerasi.html", desc: "Story oksigen terlarut dan titik aerasi." },
+        { title: "06 - Pakan", cat: "story", href: "06-pakan.html", desc: "Story jadwal dan porsi pakan harian." },
+        { title: "07 - Moulting", cat: "story", href: "07-moulting.html", desc: "Story fase ganti kulit dan perlindungan." },
+        { title: "08 - Sortir", cat: "story", href: "08-sortir.html", desc: "Story pemisahan ukuran." },
+        { title: "09 - Panen", cat: "story", href: "09-panen.html", desc: "Story panen ukuran konsumsi/induk." },
+        { title: "10 - Packing", cat: "story", href: "10-packing.html", desc: "Story pengemasan pengiriman." }
+      ];
+
+      const qInput = document.getElementById("q");
+      const clearBtn = document.getElementById("clearBtn");
+      const tagBtns = [...document.querySelectorAll(".tag-btn")];
+      const resultsEl = document.getElementById("results");
+      const emptyEl = document.getElementById("empty");
+
+      let activeCat = "all";
+
+      function render() {
+        const kw = (qInput.value || "").trim().toLowerCase();
+        const filtered = pages.filter((p) => {
+          const matchCat = activeCat === "all" || p.cat === activeCat;
+          const matchText = !kw || `${p.title} ${p.cat} ${p.desc}`.toLowerCase().includes(kw);
+          return matchCat && matchText;
+        });
+
+        resultsEl.innerHTML = filtered.map((p) => `
+          <a class="result-item" href="${p.href}">
+            <span class="result-cat">${p.cat}</span>
+            <div class="result-title">${p.title}</div>
+            <div class="result-desc">${p.desc}</div>
+          </a>
+        `).join("");
+
+        emptyEl.style.display = filtered.length ? "none" : "block";
+      }
+
+      qInput.addEventListener("input", render);
+      clearBtn.addEventListener("click", () => {
+        qInput.value = "";
+        activeCat = "all";
+        tagBtns.forEach((b) => b.classList.toggle("active", b.dataset.cat === "all"));
+        render();
+        qInput.focus();
+      });
+
+      tagBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCat = btn.dataset.cat;
+          tagBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          render();
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
